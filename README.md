@@ -12,6 +12,7 @@
 | [0268-missing-number](https://github.com/thecodingSuraj/Leetcode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/thecodingSuraj/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/thecodingSuraj/Leetcode/tree/master/0412-fizz-buzz) |
+| [2652-sum-multiples](https://github.com/thecodingSuraj/Leetcode/tree/master/2652-sum-multiples) |
 ## Bit Manipulation
 |  |
 | ------- |
