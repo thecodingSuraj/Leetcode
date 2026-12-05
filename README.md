@@ -13,6 +13,7 @@
 | [0371-sum-of-two-integers](https://github.com/thecodingSuraj/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/thecodingSuraj/Leetcode/tree/master/0412-fizz-buzz) |
 | [2652-sum-multiples](https://github.com/thecodingSuraj/Leetcode/tree/master/2652-sum-multiples) |
+| [2748-number-of-beautiful-pairs](https://github.com/thecodingSuraj/Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -55,6 +56,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/thecodingSuraj/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/thecodingSuraj/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/thecodingSuraj/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2748-number-of-beautiful-pairs](https://github.com/thecodingSuraj/Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 | [3477-fruits-into-baskets-ii](https://github.com/thecodingSuraj/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
 ## Two Pointers
 |  |
@@ -154,6 +156,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/thecodingSuraj/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/thecodingSuraj/Leetcode/tree/master/0567-permutation-in-string) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/thecodingSuraj/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2748-number-of-beautiful-pairs](https://github.com/thecodingSuraj/Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 ## String
 |  |
 | ------- |
@@ -319,4 +322,12 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/thecodingSuraj/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2748-number-of-beautiful-pairs](https://github.com/thecodingSuraj/Leetcode/tree/master/2748-number-of-beautiful-pairs) |
+## Number Theory
+|  |
+| ------- |
+| [2748-number-of-beautiful-pairs](https://github.com/thecodingSuraj/Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 <!---LeetCode Topics End-->
