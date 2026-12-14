@@ -32,6 +32,7 @@
 | [0039-combination-sum](https://github.com/thecodingSuraj/Leetcode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/thecodingSuraj/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/thecodingSuraj/Leetcode/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/thecodingSuraj/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/thecodingSuraj/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/thecodingSuraj/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thecodingSuraj/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -111,6 +112,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/thecodingSuraj/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/thecodingSuraj/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thecodingSuraj/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0494-target-sum](https://github.com/thecodingSuraj/Leetcode/tree/master/0494-target-sum) |
 ## Stack
@@ -317,6 +319,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/thecodingSuraj/Leetcode/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/thecodingSuraj/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Heap (Priority Queue)
 |  |
