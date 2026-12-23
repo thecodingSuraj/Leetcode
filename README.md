@@ -24,6 +24,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/thecodingSuraj/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/thecodingSuraj/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/thecodingSuraj/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/thecodingSuraj/Leetcode/tree/master/0016-3sum-closest) |
@@ -153,6 +154,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/thecodingSuraj/Leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/thecodingSuraj/Leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/thecodingSuraj/Leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/thecodingSuraj/Leetcode/tree/master/0076-minimum-window-substring) |
